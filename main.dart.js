@@ -12070,21 +12070,23 @@ aJ0:function aJ0(a){this.a=a},
 aJ1:function aJ1(a,b,c){this.a=a
 this.b=b
 this.c=c},
-bzC(a){var s,r,q,p,o,n,m,l=null,k=A.ad(a.h(0,"id")),j=A.aR(a.h(0,"first_name"))
+bzC(a){var s,r,q,p,o,n,m,l,k=A.ad(a.h(0,"id")),j=A.aR(a.h(0,"first_name"))
 if(j==null)j=""
 s=A.aR(a.h(0,"last_name"))
 if(s==null)s=""
 r=A.KL(B.CY,A.ad(a.h(0,"role")))
 q=A.aR(a.h(0,"requested_status"))
-q=q==null?l:A.KL(B.k3,q)
+q=q==null?null:A.KL(B.k3,q)
 p=A.aR(a.h(0,"status"))
-p=p==null?l:A.KL(B.k3,p)
+p=p==null?null:A.KL(B.k3,p)
 o=A.fm(a.h(0,"numero_adherent"))
-o=o==null?l:B.d.cQ(o)
+o=o==null?null:B.d.cQ(o)
 n=A.aR(a.h(0,"saison"))
-m=t.kc.a(a.h(0,"fiche_gerants"))
-m=m==null?l:J.f5(m)
-return new A.it(k,j,s,r,q,p,o,n,m===!0)},
+m=a.h(0,"fiche_gerants")
+A:{if(t.j.b(m)){l=J.f5(m)
+break A}if(t.f.b(m)){l=!0
+break A}l=!1
+break A}return new A.it(k,j,s,r,q,p,o,n,l)},
 kO(){var s=new A.bf(Date.now(),0,!1),r=A.b6(s)>=7?A.b2(s):A.b2(s)-1
 return""+r+"-"+(r+1)},
 FB:function FB(a,b,c){this.c=a
